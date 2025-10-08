@@ -1,6 +1,7 @@
 fastapi
 uvicorn[standard]
-twilio
-python-dotenv
 openai
+twilio
 httpx
+python-dotenv
+python-multipart
